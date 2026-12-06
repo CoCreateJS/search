@@ -1,16 +1,17 @@
 {
   "name": "@cocreate/search",
   "version": "3.0.0",
-  "description": "A simple search component in vanilla javascript. Easily configured using HTML5 attributes and/or JavaScript API.",
+  "description": "Declarative browser search controls for filtering CoCreate data views from user input through HTML attributes and JavaScript.",
   "keywords": [
+    "javascript",
+    "browser",
     "search",
-    "low-code",
+    "data-filtering",
+    "html",
+    "declarative",
     "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "components",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
