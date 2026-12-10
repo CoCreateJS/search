@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/search",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "Declarative browser search controls for filtering CoCreate data views from user input through HTML attributes and JavaScript.",
   "keywords": [
     "javascript",
